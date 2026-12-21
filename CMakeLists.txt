@@ -46,7 +46,7 @@ add_library(CloudJBuildProperties INTERFACE)
 # CloudJ_Fortran_FLAGS_<COMPILER_ID> : common flags (all build types) 
 # CloudJ_Fortran_FLAGS_<CONFIG>_<COMPILER_ID> : types-specific flags
 #
-# Valid COMPILER_ID: Intel and GNU
+# Valid COMPILER_ID: Intel (ifort and ifx) and GNU
 # Valid CONFIG: RELEASE, DEBUG, RELWITHDEBINFO
 #---------------------------------------------------------------------
 set(CloudJ_Fortran_FLAGS_Intel
@@ -98,7 +98,7 @@ set(CloudJ_Fortran_FLAGS_DEBUG_GNU
    CACHE STRING "Cloud-J compiler flags for build type debug with GNU compilers"
 )
 
-set(CLOUDJ_SUPPORTED_COMPILER_IDS "Intel" "GNU")
+set(CLOUDJ_SUPPORTED_COMPILER_IDS "Intel" "IntelLLVM" "GNU")
 if(NOT CMAKE_Fortran_COMPILER_ID IN_LIST CLOUDJ_SUPPORTED_COMPILER_IDS)
    message(FATAL_ERROR "Cloud-J does not support ${CMAKE_Fortran_COMPILER_ID} compilers")
 endif()
@@ -108,7 +108,7 @@ endif()
 #---------------------------------------------------------------------
 target_compile_options(CloudJBuildProperties
    INTERFACE
-   $<$<STREQUAL:${CMAKE_Fortran_COMPILER_ID},Intel>:
+   $<$<OR:$<STREQUAL:${CMAKE_Fortran_COMPILER_ID},Intel>,$<STREQUAL:${CMAKE_Fortran_COMPILER_ID},IntelLLVM>>:
       ${CloudJ_Fortran_FLAGS_Intel}
       $<$<CONFIG:Debug>:${CloudJ_Fortran_FLAGS_DEBUG_Intel}>
       $<$<CONFIG:RelWithDebInfo>:${CloudJ_Fortran_FLAGS_RELWITHDEBINFO_Intel}>

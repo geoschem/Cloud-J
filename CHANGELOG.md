@@ -7,6 +7,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 ## [Unreleased] - TBD
 ### Added
 - Added MAPL3 support for use in GCHP (in development) behind `MAPL3` preprocessor and CMake switches
+- Added support for Intel LLVM-based Fortran compiler (ifx)
 
 ### Changed
 - Changed the format statement in several verbose prints to avoid print errors
