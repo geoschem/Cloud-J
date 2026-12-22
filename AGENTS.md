@@ -78,9 +78,12 @@ The public interface used by GEOS-Chem and GCHP consists of the arguments of `IN
 
 ## Releases
 
-The version number lives in two places, which must match:
+The version number lives in three places, which must match:
 
 1. `project(CLOUDJ VERSION X.Y.Z ...)` in `CMakeLists.txt` (printed in the CMake header).
 2. The `## [X.Y.Z] - YYYY-MM-DD` heading in `CHANGELOG.md`.
+3. `version` and `date-released` in `CITATION.cff`.
+
+Citation metadata is kept in two files. GitHub's "Cite this repository" button reads `CITATION.cff`. Zenodo reads `.zenodo.json` when it archives a release and ignores `CITATION.cff` whenever `.zenodo.json` exists. Keep the authors, description, license and keywords the same in both. Both the README badge and `CITATION.cff` use the Zenodo concept DOI `10.5281/zenodo.12734992`, which always resolves to the latest release, so neither needs a new DOI at release time.
 
 Releases are prepared on a `release/X.Y.Z` branch and merged into `main` by pull request.

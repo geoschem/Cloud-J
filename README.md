@@ -5,7 +5,7 @@
   <a href="https://github.com/geoschem/cloud-j/releases"><img src="https://img.shields.io/github/v/release/geoschem/cloud-j?label=Latest%20Stable%20Release"></a>
   <a href="https://github.com/geoschem/cloud-j/releases/"><img src="https://img.shields.io/github/release-date/geoschem/cloud-j"></a>
   <br />
-  <a href="https://doi.org/10.5281/zenodo.13862693"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.13862693.svg" alt="DOI"></a>
+  <a href="https://doi.org/10.5281/zenodo.12734992"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.12734992.svg" alt="DOI"></a>
   <a href="https://github.com/geoschem/Cloud-J/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-GPLv3-blue.svg"></a>
   <a href="https://github.com/geoschem/Cloud-J/actions/workflows/ubuntu.yml"><img src="https://github.com/geoschem/Cloud-J/actions/workflows/ubuntu.yml/badge.svg" alt="Ubuntu"></a>
   <a href="https://github.com/geoschem/Cloud-J/actions/workflows/mac.yml"><img src="https://github.com/geoschem/Cloud-J/actions/workflows/mac.yml/badge.svg" alt="Mac"></a>
