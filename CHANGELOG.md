@@ -4,13 +4,26 @@ This file documents all notable changes to the Cloud-J repository since the init
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased] - TBD
+## [8.0.3] - 2026-12-22
+### Added
+- Added MAPL3 support for use in GCHP (in development) behind `MAPL3` preprocessor and CMake switches
+- Added support for Intel LLVM-based Fortran compiler (ifx)
+- Added `AGENTS.md` (with `CLAUDE.md` symlinked to it) to provide instructions for AI coding agents
+- Added `SECURITY.md` describing how to report security vulnerabilities
+- Added `CITATION.cff` so that GitHub displays a "Cite this repository" button
+- Added "AI disclosure" section to `.github/PULL_REQUEST_TEMPLATE.md`
+
 ### Changed
 - Changed the format statement in several verbose prints to avoid print errors
-- Replaced the gcc 12 compiler wtih gcc 15 in the MacOS GitHub action
+- Replaced the gcc 12 compiler with gcc 15 in the MacOS GitHub action
 - Updated GitHub Action `checkout@v4` (which is deprecated) to `checkout@v6`
+- Updated the Cloud-J version number to 8.0.3 in `CMakeLists.txt`
+- Changed the README DOI badge to the Zenodo concept DOI, which always resolves to the latest release, instead of the 8.0.1 version DOI
 
-## [8.0.2] - 2015-03-25
+### Security
+- Set GitHub Actions (`Mac`, `Ubuntu`, `Windows`) workflow permissions to read-only (`contents: read`)
+
+## [8.0.2] - 2025-03-25
 ### Added
 - Added Github actions workflow to build on Windows
 - Added tests which compare the output of Cloud-J to some saved reference output

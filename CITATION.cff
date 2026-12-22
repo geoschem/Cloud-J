@@ -1,0 +1,53 @@
+cff-version: 1.2.0
+message: >-
+  If you use Cloud-J in your research, please cite the paper below
+  (preferred-citation) and the version of the software you used.
+title: "Cloud-J"
+abstract: >-
+  Cloud-J: A multi-scattering eight-stream radiative transfer model for
+  solar radiation.
+type: software
+authors:
+  - given-names: Elizabeth
+    family-names: Lundgren
+    affiliation: Harvard University
+  - given-names: Michael J.
+    family-names: Prather
+    affiliation: "University of California, Irvine"
+    orcid: "https://orcid.org/0000-0002-9442-8109"
+  - given-names: Daniel
+    family-names: Jacob
+    affiliation: Harvard University
+version: 8.0.3
+date-released: "2026-12-22"
+# Zenodo concept DOI: always resolves to the latest archived release
+doi: 10.5281/zenodo.12734992
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.12734992
+    description: Zenodo concept DOI (all versions)
+repository-code: "https://github.com/geoschem/Cloud-J"
+license: GPL-3.0
+keywords:
+  - radiative-transfer
+  - clouds
+  - geos-chem
+  - atmospheric-chemistry
+  - atmospheric-modeling
+  - photolysis
+  - atmospheric-composition
+  - aerosols
+  - earth-system-modeling
+preferred-citation:
+  type: article
+  title: "Photolysis rates in correlated overlapping cloud fields: Cloud-J 7.3c"
+  authors:
+    - given-names: Michael J.
+      family-names: Prather
+      orcid: "https://orcid.org/0000-0002-9442-8109"
+  journal: Geoscientific Model Development
+  volume: 8
+  start: 2587
+  end: 2595
+  year: 2015
+  doi: 10.5194/gmd-8-2587-2015
