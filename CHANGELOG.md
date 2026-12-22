@@ -11,6 +11,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 - Added `AGENTS.md` (with `CLAUDE.md` symlinked to it) to provide instructions for AI coding agents
 - Added `SECURITY.md` describing how to report security vulnerabilities
 - Added `CITATION.cff` so that GitHub displays a "Cite this repository" button
+- Added "AI disclosure" section to `.github/PULL_REQUEST_TEMPLATE.md`
 
 ### Changed
 - Changed the format statement in several verbose prints to avoid print errors
