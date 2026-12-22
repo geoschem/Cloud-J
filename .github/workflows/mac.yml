@@ -7,6 +7,9 @@ on:
   pull_request:
   workflow_dispatch:
 
+permissions:
+  contents: read
+
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref || github.run_id }}
   cancel-in-progress: true
@@ -35,5 +38,4 @@ jobs:
         run: cmake --build build  --verbose
       
       - name: Run tests
-        run: ctest -C ${{ matrix.build_type }} --rerun-failed --output-on-failure . --verbose
-        working-directory: build
+        run: ctest -C ${{ matrix.build_type }} --rerun-failed --output-on-failure . --verbose        working-directory: build

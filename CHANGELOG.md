@@ -4,7 +4,7 @@ This file documents all notable changes to the Cloud-J repository since the init
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased] - TBD
+## [8.0.3] - 2026-12-22
 ### Added
 - Added MAPL3 support for use in GCHP (in development) behind `MAPL3` preprocessor and CMake switches
 - Added support for Intel LLVM-based Fortran compiler (ifx)
@@ -13,8 +13,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 - Changed the format statement in several verbose prints to avoid print errors
 - Replaced the gcc 12 compiler wtih gcc 15 in the MacOS GitHub action
 - Updated GitHub Action `checkout@v4` (which is deprecated) to `checkout@v6`
+- Changed GitHub Actions (`Mac`, `Windows`, `Ubuntu`) to read the GitHub token but not to overwrite it
 
-## [8.0.2] - 2015-03-25
+## [8.0.2] - 2025-03-25
 ### Added
 - Added Github actions workflow to build on Windows
 - Added tests which compare the output of Cloud-J to some saved reference output
